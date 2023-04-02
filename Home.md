@@ -16,7 +16,7 @@ El enunciado del proyecto se puede encontrar [aquí](../tree/master/Proyecto_ana
 
 # Entregables - Proyecto 1
 
-## Jupyter
+## Código
 
 Todo el desarrollo del proyecto se realizó en un archivo Jupyter que contiene tanto el código desarrollado en cada una de las etapas, como descripciones específicas que acompañan el código en cada sección. Para poder ejecutar este archivo correctamente, se debe correr en una máquina con Python instalado y haber instalado correctamente todas las librerías del código (`$ pip install ...`).
 
@@ -40,7 +40,7 @@ Adjunto al archivo de documentación presentado, se creó un video explicativo e
 
 El video se puede encontrar en [este enlace](https://youtu.be/0pDxSlsQr38).
 
-# Prueba
+## Prueba
 
 Finalmente, y de caracter *adicional*, se presenta también un código de prueba para ilustrar cómo el cliente podría utilizar el modelo Joblib exportado, con el fin de que este proceso sea mucho más claro, ya que se requiere de un preprocesamiento que está incluido en un archivo de [utilidades](../tree/master/Entregables_P1/utils.py).
 
