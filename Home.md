@@ -4,7 +4,7 @@ Desarrollo del proyecto del curso Inteligencia de Negocios.
 
 ## Enunciado
 
-El enunciado del proyecto se puede encontrar [aquí](../../tree/master/Proyecto_anal%C3%ADtica%20de%20textos_202310.pdf)
+El enunciado del proyecto se puede encontrar [aquí](../tree/master/Proyecto_anal%C3%ADtica%20de%20textos_202310.pdf)
 
 **Contexto:** Análisis de sentimientos en reseñas de películas
 
