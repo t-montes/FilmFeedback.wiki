@@ -14,6 +14,21 @@ El enunciado del proyecto se puede encontrar [aquí](../tree/master/Proyecto_ana
 - Luccas Rojas
 - Brian Manuel Rivera
 
+# Entregables - Proyecto 1, Parte 2
+
+## Aplicación
+
+Para el desarrollo de una aplicación en la cuál se pudiera utilizar el mejor modelo obtenido en la etapa 1, se tomaron tanto el [archivo de utilidades](../tree/master/utils.py) como el [mejor modelo](../tree/master/best_model.joblib) (en formato `.joblib`) obtenidos al final de la etapa 1. Ya con estos archivos, se desarrolló un proyecto en Django que implementa un API que permite una interacción mucho más sencilla con el modelo y un Front web, que permite la interacción natural de un usuario con el modelo.
+
+Para poder hacer uso de la aplicación, se deben instalar todos los requerimientos y posteriormente, ya se puede correr la aplicación django; es decir correr estos dos comandos:
+
+```bash
+$ pip install -r requirements.txt
+$ py manage.py runserver
+```
+
+## Documentación
+
 # Entregables - Proyecto 1, Parte 1
 
 ## Código
