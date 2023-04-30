@@ -29,6 +29,15 @@ $ py manage.py runserver
 
 ## Documentación
 
+Se creó un archivo de documentación con la descripción de la etapa 2 del proyecto, la justificación de cada una de las decisiones que se tomaron (tanto a nivel de software como a nivel de resultados), así como la aplicación resultante al final.
+
+El documento se puede encontrar en [este enlace](../tree/master/docs_P2/Proyecto1BI-documentacion2.pdf).
+
+Adjunto al archivo de documentación presentado, se creó un video explicativo en el que se demuestra en funcionamiento la aplicación, así como se explican las decisiones de Software que se tomaron.
+
+El video del funcionamiento se puede encontrar en [este enlace](https://youtu.be/3d27hOW2ZQ8).
+
+
 # Entregables - Proyecto 1, Parte 1
 
 ## Código
@@ -47,7 +56,7 @@ El archivo joblib del mejor modelo se puede encontrar en [este enlace](../tree/m
 
 ## Documentación
 
-Se creó un archivo de documentación con la descripción de cada una de las etapas desarrolladas en el proyecto, la justificación de cada una de las decisiones que se tomaron, así como los resultados y todo lo requerido.
+Se creó un archivo de documentación con la descripción de la primera etapa del proyecto, la justificación de cada una de las decisiones que se tomaron, así como los resultados y todo lo requerido.
 
 El documento se puede encontrar en [este enlace](../tree/master/docs_P1/Proyecto1BI-documentacion.pdf).
 
